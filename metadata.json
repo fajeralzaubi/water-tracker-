@@ -1,0 +1,6 @@
+{
+  "name": "Water Tracker - متتبع شرب الماء",
+  "description": "تطبيق بسيط لتسجيل كمية الماء التي تشربها يوميًا ومتابعة تقدمك نحو هدفك اليومي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
